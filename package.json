@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "4.13.0",
-    "@lhci/cli": "0.15.1",
+    "@lhci/cli": "0.17.0",
     "@playwright/test": "1.63.0",
     "@vitest/coverage-v8": "5.0.1",
     "html-validate": "11.16.0",
